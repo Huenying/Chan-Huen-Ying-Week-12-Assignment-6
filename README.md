@@ -62,6 +62,7 @@ The system reads environment variables with `python-dotenv` and loads the API ke
 
 ### 3.5 Fail-Closed Workflow
 The workflow allows model execution only when validation, ethical input filtering, and rate limiting all pass. It also blocks final delivery if output moderation fails. This design ensures that security checks are not optional side paths and are always part of normal request handling.
+
 ---
 
 ## 4. How to Use the Security Module
